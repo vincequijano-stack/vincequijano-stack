@@ -1,5 +1,5 @@
 # 💫 About Me:
-📌About me<br><br>- 💻 Software Engineer<br>- 🌐 Web Developer<br>- ✨ UI/UX Designer
+📌<br><br>- 💻 Software Engineer<br>- 🌐 Web Developer<br>- ✨ UI/UX Designer
 
 
 ## 🌐 Socials:
